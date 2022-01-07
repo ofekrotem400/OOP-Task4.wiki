@@ -9,9 +9,9 @@ From these requests we recieve the graph(the map we are working on), our agents 
 - Yonatan Tal
 
 ## Pages:
-[Home Page](https://www.python.org/downloads/)   
+[Home Page](https://github.com/ofekrotem400/OOP-Task4/wiki)   
 
-[How to Run Project](https://www.python.org/downloads/)   
+[How to Run Project](https://github.com/ofekrotem400/OOP-Task4/wiki/How-to-run-project)   
 
 [Classes](https://www.python.org/downloads/)   
 
