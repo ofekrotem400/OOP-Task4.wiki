@@ -96,4 +96,9 @@ Full end of game message:
 Grade: 256   
 Moves: 546  
 Full end of game message:  
-{"GameServer":{"pokemons":4,"is_logged_in":false,"moves":546,"grade":256,"game_level":15,"max_user_level":-1,"id":0,"graph":"data/A3","agents":1}}
+{"GameServer":{"pokemons":4,"is_logged_in":false,"moves":546,"grade":256,"game_level":15,"max_user_level":-1,"id":0,"graph":"data/A3","agents":1}}        
+
+
+[Back to home page](https://github.com/ofekrotem400/OOP-Task4/wiki)     
+
+
