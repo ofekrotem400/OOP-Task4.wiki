@@ -11,14 +11,14 @@ From these requests we recieve the graph(the map we are working on), our agents 
 ## Pages:
 [Home Page](https://github.com/ofekrotem400/OOP-Task4/wiki)   
 
-[How to Run Project](https://github.com/ofekrotem400/OOP-Task4/wiki/How-to-run-project)   
+[Classes](https://github.com/ofekrotem400/OOP-Task4/wiki/Classes)          
 
-[Classes](https://www.python.org/downloads/)   
+[GamePlay](https://github.com/ofekrotem400/OOP-Task4/wiki/GamePlay)
 
-[The Algorithm](https://www.python.org/downloads/)       
+[How to Run Project](https://github.com/ofekrotem400/OOP-Task4/wiki/How-to-run-project)    
 
-[Screenshots](https://www.python.org/downloads/)   
+[Results](https://github.com/ofekrotem400/OOP-Task4/wiki/Results)      
+       
+[The Algorithm](https://github.com/ofekrotem400/OOP-Task4/wiki/The-Algorithm)          
 
-[Results](https://www.python.org/downloads/)
-
-[UML Diagram](https://www.python.org/downloads/)
+[UML Diagram](https://github.com/ofekrotem400/OOP-Task4/wiki/UML-Diagram)
