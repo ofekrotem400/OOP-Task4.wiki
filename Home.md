@@ -15,6 +15,8 @@ From these requests we recieve the graph(the map we are working on), our agents 
 
 [Classes](https://www.python.org/downloads/)   
 
+[The Algorithm](https://www.python.org/downloads/)       
+
 [Screenshots](https://www.python.org/downloads/)   
 
 [Results](https://www.python.org/downloads/)
