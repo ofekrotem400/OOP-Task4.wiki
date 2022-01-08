@@ -22,4 +22,7 @@
 ```bash
   python3 Ex4.py <level>
 ```
-5. Sit back and enjoy the game :)
+5. Sit back and enjoy the game :)      
+
+[Back to home page](https://github.com/ofekrotem400/OOP-Task4/wiki)    
+
