@@ -25,3 +25,5 @@ This is the main script that runs the game. it includes the following functions:
 
 ### Ex4
 The main file to run this project. It runs the script in student_code.py from given level or if no level is given starts game to level 11 by default.
+
+[Back to home page](https://github.com/ofekrotem400/OOP-Task4/wiki)
