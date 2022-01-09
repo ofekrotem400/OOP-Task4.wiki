@@ -64,9 +64,9 @@ Full end of game message:
 
 ### Level 10:
 Grade: 130   
-Moves: 275  
+Moves: 270  
 Full end of game message:  
-{"GameServer":{"pokemons":5,"is_logged_in":false,"moves":275,"grade":130,"game_level":10,"max_user_level":-1,"id":0,"graph":"data/A2","agents":1}}
+{"GameServer":{"pokemons":5,"is_logged_in":false,"moves":270,"grade":130,"game_level":10,"max_user_level":-1,"id":0,"graph":"data/A2","agents":1}}
 
 ### Level 11:
 Grade: 1247   
